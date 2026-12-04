@@ -1,0 +1,105 @@
+[
+    {
+    "id":"Headphones-(1)-Pro",
+    "name":"Headphones (1) Pro",
+    "price":349,
+    "category":"Headphones",
+    "colors": [
+      { "name": "Black", "hex": "#2F3234", "image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-pro-black.webp?v=1790058506&width=1000&height=1000&crop=center" },
+      { "name": "White", "hex": "#FFFFFF", "image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-pro-white.webp?v=1790058506&width=1200&height=1200&crop=center" }
+    ]
+
+    },
+    {
+      "id":"Headphones-(1)",
+    "name":"Headphones (1)",
+    "price":249,
+    "category":"Headphones",
+    "colors": [
+      { "name": "White", "hex": "#FFFFFF", "image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-white-3_4-view-thumbnail.webp?v=1788847549&width=1000&height=1000&crop=center" },
+      { "name": "Black", "hex": "#2F3234", "image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-black-3_4-view-thumbnail.webp?v=1788847549&width=200&height=200&crop=center 200w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-black-3_4-view-thumbnail.webp?v=1788847549&width=400&height=400&crop=center 400w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-black-3_4-view-thumbnail.webp?v=1788847549&width=600&height=600&crop=center 600w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-black-3_4-view-thumbnail.webp?v=1788847549&width=800&height=800&crop=center 800w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-black-3_4-view-thumbnail.webp?v=1788847549&width=1000&height=1000&crop=center 1000w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-black-3_4-view-thumbnail.webp?v=1788847549&width=1200&height=1200&crop=center 1200w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-black-3_4-view-thumbnail.webp?v=1788847549&width=1400&height=1400&crop=center 1400w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-black-3_4-view-thumbnail.webp?v=1788847549&width=1600&height=1600&crop=center 1600w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-black-3_4-view-thumbnail.webp?v=1788847549&width=1800&height=1800&crop=center 1800w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-black-3_4-view-thumbnail.webp?v=1788847549&width=2000&height=2000&crop=center 2000w" }
+    ]
+    },
+    {
+      "id":"Headphones-(A)",
+    "name":"Headphones (A)",
+    "price":149,
+    "category":"Headphones",
+    "colors": [
+      { "name": "Yellow", "hex": "#FFFF00", "image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-a-yellow-3_4-view-thumbnail.webp?v=1788847550&width=1000&height=1000&crop=center" },
+      { "name": "White", "hex": "#FFFFFF", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-a-white-3_4-view-thumbnail.webp?v=1788847550&width=1200&height=1200&crop=center" },
+      { "name": "Black", "hex": "#2F3234", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-a-black-3_4-view-thumbnail.webp?v=1788847550&width=1200&height=1200&crop=center" },
+      { "name": "Pink", "hex": "#D9BAC4", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-a-pink-3_4-view-thumbnail.webp?v=1788847550&width=1200&height=1200&crop=center" }
+    ]
+    },
+    {
+      "id":"Ear-(3A)",
+    "name":"Ear (3a)",
+    "price":99,
+    "category":"Earbuds",
+    "colors": [
+      { "name": "Pink", "hex": "#FFC0CB", "image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/product-thumbnail-pink.png?v=1782317092&width=1000&height=1000&crop=center" },
+      { "name": "White", "hex": "#FFFFFF", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/product-thumbnail-white.png?v=1782317086&width=1000&height=1000&crop=center" },
+      { "name": "Black", "hex": "#2F3234", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/product-thumbnail-black.png?v=1782317089&width=1000&height=1000&crop=center" },
+      { "name": "Yellow", "hex": "#FFFF00", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/product-thumbnail-yellow.png?v=1782317095&width=1000&height=1000&crop=center" }
+    ]
+    },
+    {
+      "id":"Ear-(3)",
+    "name":"Ear (3)",
+    "price":149,
+    "category":"Earbuds",
+    "colors": [
+      { "name": "White", "hex": "#FFFFFF", "image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Ear3-white_9c7c5465-3f29-4bb9-a438-7883444a6bad.png?v=1756911995&width=1000&height=980&crop=center" },
+      { "name": "Black", "hex": "#222222", "image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Ear3-black.png?v=1756912009&width=1200&height=1176&crop=center" }
+    ]
+    },
+    {
+      "id":"Ear-(Open)",
+    "name":"Ear (open)",
+    "price":89,
+    "category":"Earbuds",
+    "colors": [
+      { "name": "Sky-blue", "hex": "#6191B4", "image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/ear-open-plp.png?v=1777975269&width=1000&height=1000&crop=center" },
+      { "name": "White", "hex": "#FFFFFF","image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0028_Ear-_open_-white.png?v=1753436557&width=200&height=200&crop=center 200w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0028_Ear-_open_-white.png?v=1753436557&width=400&height=400&crop=center 400w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0028_Ear-_open_-white.png?v=1753436557&width=600&height=600&crop=center 600w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0028_Ear-_open_-white.png?v=1753436557&width=800&height=800&crop=center 800w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0028_Ear-_open_-white.png?v=1753436557&width=1000&height=1000&crop=center 1000w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0028_Ear-_open_-white.png?v=1753436557&width=1200&height=1200&crop=center 1200w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0028_Ear-_open_-white.png?v=1753436557&width=1400&height=1400&crop=center 1400w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0028_Ear-_open_-white.png?v=1753436557&width=1600&height=1600&crop=center 1600w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0028_Ear-_open_-white.png?v=1753436557&width=1800&height=1800&crop=center 1800w, https://cdn.shopify.com/s/files/1/0376/5420/0459/files/0000s_0028_Ear-_open_-white.png?v=1753436557&width=2000&height=2000&crop=center 2000w" }
+    ]
+    },
+    {
+    "id":"phone-(4a)-Pro",
+    "name":"Phone (4A) pro",
+    "category":"Phones",
+    "price":349,
+    "colors": [
+      { "name": "Pink", "hex": "#E1D2D9", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Phone-4a-Pro-Pink.png?v=1771948206&width=1200&height=1200&crop=center" },
+      { "name": "Grey", "hex": "#242935", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Phone-4a-Pro-Black.png?v=1771948315&width=1200&height=1200&crop=center" },
+      {  "name": "White", "hex":"#FFFFFF", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Phone-4a-Pro-White.png?v=1771948315&width=1200&height=1200&crop=center" }
+    ]
+    
+  },
+    {
+    "id":"phone-(4a)",
+    "name":"Phone (4A)",
+    "price":349,
+    "category":"Phones",
+    "colors": [
+      { "name": "White", "hex": "#FFFFFF", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Phone-4a-White.png?v=1771948069&width=1200&height=1200&crop=center" },
+      { "name": "Pink", "hex": "#E1D2D9", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Phone-4a-Pink.png?v=1771948069&width=1200&height=1200&crop=center" },
+      { "name": "Black", "hex": "#242935",  "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Phone-4a-Black.png?v=1771948069&width=1200&height=1200&crop=center" },
+      { "name": "Blue", "hex": "#086A8F",  "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/Phone-4a-Blue.png?v=1771948016&width=1200&height=1200&crop=center" }
+    ]
+    
+  },
+    {
+    "id":"phone-(4a)",
+    "name":"Phone (4A)",
+    "price":349,
+    "category":"Phones",
+    "colors": [
+      { "name": "Blue", "hex": "#568AC6", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/product-thumbnail-blue.webp?v=1782912563&width=1200&height=1200&crop=center" },
+      { "name": "White", "hex": "#FFFFFF", "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/product-thumbnail-white.webp?v=1782912554&width=1200&height=1200&crop=center" },
+      { "name": "Black", "hex": "#242935",  "image":"https://cdn.shopify.com/s/files/1/0376/5420/0459/files/product-thumbnail-black.webp?v=1782912560&width=1200&height=1200&crop=center" }
+    ]
+    
+  }
+    
+  ]

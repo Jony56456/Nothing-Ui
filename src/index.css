@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@font-face {
+  font-family: Nothing;
+  src: url(/public/Home/fonts/DGPYmcrD.otf);
+}
+@font-face {
+  font-family: Nothing-heading;
+  src: url(/public/Home/fonts/DVQYVosZ.otf);
+}
+@font-face {
+  font-family: Geist-mono;
+  src: url(/public/Home/fonts/GeistMono-Thin.otf);
+}
+
+
+mux-player::part(bottom),
+mux-player::part(center),
+mux-player::part(top) {
+  display: none !important;
+}
+::selection{
+  background: #595A5A;
+  color: white;
+}
+
+.menuPanel {
+  display: none;
+}
+
+@keyframes anime {
+  0% {
+    opacity: 0;
+  }
+
+  100%{
+    opacity: 100%;
+  }
+}
