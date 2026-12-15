@@ -76,9 +76,9 @@ const Home = () => {
         <div className=' h-[30vh] w-full text-white px-[1.5vw] bottom-0 absolute gap-4 flex flex-col justify-center'>
             <h3 className='font-["Nothing"] text-[1.2vw] uppercase max-sm:text-[2.5vh] '>Black Friday</h3>
             <h1 className=' w-[30%] text-[2.6vw] font-["Nothing-heading"] leading-[2.8vw] max-sm:text-[9vw] max-sm:w-full max-sm:leading-[8vw]  '>The tech you want. The prices you’ve waited for.</h1>
-            <button className='w-fit px-[0.8vw] py-[0.5vw] font-bold bg-white text-center mt-[1.5vw] flex gap-2 rounded-[0.2vw] text-black text-[1.2vh] font-["geist-mono"] uppercase max-sm:px-[5vw] max-sm:py-[3vw] max-sm:text-[3.2vw] max-sm:items-center max-sm:mt-[2vh] max-sm:rounded-[1.5vw] max-xl:px-[1.7vw] max-xl:py-[1.3vh] max-xl:text-[1.5vh] max-xl:items-center '>Shop Now
+           <a href="/collection/shop-all"><button className='w-fit px-[0.8vw] py-[0.5vw] font-bold bg-white text-center mt-[1.5vw] flex gap-2 rounded-[0.2vw] text-black text-[1.2vh] font-["geist-mono"] uppercase max-sm:px-[5vw] max-sm:py-[3vw] max-sm:text-[3.2vw] max-sm:items-center max-sm:mt-[2vh] max-sm:rounded-[1.5vw] max-xl:px-[1.7vw] max-xl:py-[1.3vh] max-xl:text-[1.5vh] max-xl:items-center '>Shop Now
                 <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M10 9C10.5523 9 11 8.55228 11 8C11 7.44772 10.5523 7 10 7C9.44772 7 9 7.44772 9 8C9 8.55228 9.44772 9 10 9Z" fill="currentColor"></path><path d="M8 11C8.55228 11 9 10.5523 9 10C9 9.44772 8.55228 9 8 9C7.44772 9 7 9.44772 7 10C7 10.5523 7.44772 11 8 11Z" fill="currentColor"></path><path d="M6 13C6.55228 13 7 12.5523 7 12C7 11.4477 6.55228 11 6 11C5.44772 11 5 11.4477 5 12C5 12.5523 5.44772 13 6 13Z" fill="currentColor"></path><path d="M8 7C8.55228 7 9 6.55228 9 6C9 5.44772 8.55228 5 8 5C7.44772 5 7 5.44772 7 6C7 6.55228 7.44772 7 8 7Z" fill="currentColor"></path><path d="M6 5C6.55228 5 7 4.55228 7 4C7 3.44772 6.55228 3 6 3C5.44772 3 5 3.44772 5 4C5 4.55228 5.44772 5 6 5Z" fill="currentColor"></path></svg>
-            </button>
+            </button></a>
         </div>
         </div>
 
