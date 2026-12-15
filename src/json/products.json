@@ -14,6 +14,11 @@
       "id":"Headphones-(1)",
     "name":"Headphones (1)",
     "price":249,
+    "specification":[
+      {"first":"Up to 80 hours of playback"}, 
+      {"second":"Sound by kef"}, 
+      {"third":"Real-Time adaptive anc"}
+    ],
     "category":"Headphones",
     "colors": [
       { "name": "White", "hex": "#FFFFFF", "image": "https://cdn.shopify.com/s/files/1/0376/5420/0459/files/headphone-1-white-3_4-view-thumbnail.webp?v=1788847549&width=1000&height=1000&crop=center" },
@@ -90,8 +95,8 @@
     
   },
     {
-    "id":"phone-(4a)",
-    "name":"Phone (4A)",
+    "id":"phone-(4a)-pro",
+    "name":"Phone (4A) Pro",
     "price":349,
     "category":"Phones",
     "colors": [
